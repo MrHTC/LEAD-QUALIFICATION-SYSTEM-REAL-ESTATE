@@ -1,9 +1,8 @@
 # propertyvala-qualification-agent
 
-Single-agent repo for agentic lead engine.
+0-100 scoring with 6 factors.
 
 ## Install
+```bash
 pip install -e .
-
-## Usage
-python run.py
+```
